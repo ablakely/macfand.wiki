@@ -1,4 +1,4 @@
-macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.html#Configuration-Files) for it's configuration file as well as profile.
+macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.html#Configuration-Files) for it's configuration file as well as profile.  By default the configuration is read from `/etc/macfand.conf`.
 
 ## Cheat Sheet
     var = "string";                          # string
