@@ -1,4 +1,13 @@
+macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.html#Configuration-Files) for it's configuration file as well as profile.
 
+## Cheat Sheet
+    var = "string";                          # string
+    var = 1;                                 # integer
+    var = true;                              # boolean
+    var = (1, 2, 3);                         # array of integers
+    var = ("a", "b");                        # array of strings
+    var = { var = "string"; var2 = 1; };     # element
+    var = ( { var = "string"; var2 = 1; } ); # array of elements
 
 # Configuration Options
 ### Model Identifier
