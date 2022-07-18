@@ -11,7 +11,7 @@ macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.h
 
 # Configuration Options
 ### Model Identifier
-This is used to load a profile for the given ID.  A profile is a default configuration that is known to work with that machine, but can be overridden using `/etc/macfand.conf` See [Profiles](https://github.com/ablakely/macfand/wiki/Profiles) for more information.
+This is used to load a profile for the given ID.  A profile is a default configuration that is known to work with that machine, but can be overridden using `/etc/macfand.conf`. See [Profiles](https://github.com/ablakely/macfand/wiki/Profiles) for more information.
 
     modelID = "macpro1,1";
 
