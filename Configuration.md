@@ -10,6 +10,12 @@ macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.h
     var = ( { var = "string"; var2 = 1; } ); # array of elements
 
 # Configuration Options
+### Profile Directory
+This is used to specify the directory that contains profiles.
+
+    profilesDir = "/usr/local/macfand/machines/";
+
+
 ### Model Identifier
 This is used to load a profile for the given ID.  A profile is a default configuration that is known to work with that machine, but can be overridden using `/etc/macfand.conf`. See [Profiles](https://github.com/ablakely/macfand/wiki/Profiles) for more information.
 
