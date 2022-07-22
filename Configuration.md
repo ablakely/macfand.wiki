@@ -13,7 +13,7 @@ macfand uses [libconfig](https://www.hyperrealm.com/libconfig/libconfig_manual.h
 ### Profile Directory
 This is used to specify the directory that contains profiles.
 
-    profilesDir = "/usr/local/macfand/machines/";
+    profileDir = "/usr/local/macfand/machines/";
 
 
 ### Model Identifier
