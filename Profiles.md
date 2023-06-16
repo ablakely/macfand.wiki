@@ -12,16 +12,16 @@ This is the default configuration to be used if values aren't specified by the u
 
     profile = {
         sensor_desc = (
-		{
+               {
 			sensor = "IC0C";
 			value = "CPU Core";
-		},
+               },
         );
         fan_desc = (
-		{
+               {
 			num = 1;
 			value = "CPU";
-                }
+               }
         );
     };
 
