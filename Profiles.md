@@ -21,6 +21,7 @@ This is the default configuration to be used if values aren't specified by the u
 		{
 			num = 1;
 			value = "CPU";
+                }
         );
     };
 
